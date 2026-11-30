@@ -4,22 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Acervo Cine | Documentales de memoria</title>
-<meta name="description" content="Documentales de vida sobre tus padres y abuelos, hechos con el oficio del cine documental profesional. San Luis Potosí.">
-<meta name="theme-color" content="#F4F3EF">
+<meta name="description" content="Películas sobre las personas, los lugares y las historias que vale la pena recordar. Documentales desde San Luis Potosí.">
+<meta name="theme-color" content="#141414">
+<link rel="canonical" href="https://acervocine.com/">
 <meta property="og:title" content="Acervo Cine">
-<meta property="og:description" content="Cada familia es una colección. Nosotros la hacemos cine.">
-<meta property="og:image" content="https://isaacazares.github.io/timelessdocs.com/assets/og.jpg">
+<meta property="og:description" content="Películas sobre las personas, los lugares y las historias que vale la pena recordar.">
+<meta property="og:image" content="https://acervocine.com/assets/og.jpg">
+<meta property="og:url" content="https://acervocine.com/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141414'/%3E%3Ctext x='8' y='48' font-family='Arial,sans-serif' font-weight='700' font-size='34' fill='%23F4F3EF'%3EAC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141414'/%3E%3Ctext x='8' y='48' font-family='Arial,sans-serif' font-weight='700' font-size='34' fill='%23FFFFFF'%3EAC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:#F4F3EF;color:#141414;font-family:'Instrument Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-img{max-width:100%}
+body{margin:0;background:#FFFFFF;color:#141414;font-family:'Instrument Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{max-width:100%}
 a:focus-visible{outline:2px solid #8E2F22;outline-offset:3px}
 
 a{color:#141414}a:hover{color:#8E2F22}
@@ -42,65 +44,106 @@ a{color:#141414}a:hover{color:#8E2F22}
 .navl{display:none}
 .pg{padding:0 18px}
 }
+.hero{position:relative;min-height:max(720px,100vh);color:#FFFFFF;display:flex;flex-direction:column;justify-content:space-between}
+.hero h1{font-size:clamp(40px,5.4vw,84px);font-weight:500;letter-spacing:-.035em;line-height:1.02;margin:0;max-width:15ch}
+.btnw{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;background:#FFFFFF;color:#141414;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.btnw:hover{background:#8E2F22;color:#FFFFFF}
+.navw a{color:#FFFFFF;text-decoration:none}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
+.foot a{color:#F4F3EF;text-decoration:none}
+.foot a:hover{color:#FFFFFF;text-decoration:underline}
+@media (max-width: 860px){
+.gal>*{grid-column:span 12 !important;margin-top:0 !important}
+.hero h1{max-width:none}
+.hfr p{text-align:left !important}
+.galtxt{position:static !important;transform:none !important;width:auto !important;margin-top:40px !important;text-align:left !important}
+}
 </style>
 </head>
 <body>
-<header class="pg" style="display:flex;justify-content:space-between;align-items:center;min-height:64px;font-size:15px;font-weight:600">
-<nav class="navl" aria-label="Principal"><a href="#familia" style="text-decoration:none">Historias de familia</a><a href="#indice" style="text-decoration:none">Historias de origen</a><a href="#indice" style="text-decoration:none">Colección</a></nav>
-<div style="display:flex;gap:24px;align-items:center"><a href="#regalo" style="text-decoration:none;color:#8E2F22">Regala su historia →</a><a href="#contacto" style="text-decoration:none">Contacto</a></div>
-</header>
+<div style="width:100%;background:#FFFFFF">
 <main>
-<section class="pg" id="inicio" style="padding-bottom:28px">
-<div class="rule" style="padding-top:8px;display:flex;align-items:flex-end;gap:2vw;flex-wrap:wrap">
-<h1 class="mega" style="margin:0;font-weight:700">Acervo</h1>
-<span style="font-size:clamp(22px,4vw,62px);font-weight:700;letter-spacing:.14em;background:#8E2F22;color:#FFFFFF;padding:.18em .2em .14em .34em;line-height:1;margin-bottom:1.2vw">CINE</span>
+<section class="hero" id="inicio">
+<img fetchpriority="high" src="assets/entrevista.webp" alt="Mujer mayor sonriendo durante una entrevista en su cocina" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%">
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,20,.72) 0%,rgba(20,20,20,.35) 45%,rgba(20,20,20,0) 70%),linear-gradient(0deg,rgba(20,20,20,.65) 0%,rgba(20,20,20,0) 35%)"></div>
+<header class="pg" style="position:relative;display:flex;justify-content:space-between;align-items:center;min-height:88px;gap:20px">
+<a href="#inicio" aria-label="Acervo Cine, inicio" style="text-decoration:none"><span style="display:inline-flex;align-items:center;gap:5px;color:#FFFFFF"><span style="font-size:34px;font-weight:700;letter-spacing:-.055em;line-height:.8">Acervo</span><span style="background:#8E2F22;color:#FFFFFF;font-size:9px;font-weight:700;letter-spacing:.14em;padding:3px 3px 2px 4px;line-height:1">CINE</span></span></a>
+<nav class="navl navw" aria-label="Principal" style="font-size:15px;font-weight:600"><a href="#familia">Historias de familia</a><a href="#indice">Historias de origen</a><a href="#indice">Colección</a><a href="#contacto">Contacto</a></nav>
+</header>
+<div class="pg" style="position:relative;display:flex;flex-direction:column;gap:28px;padding-top:40px;padding-bottom:40px">
+<h1>Cada familia es una colección. Nosotros la hacemos cine.</h1>
+<p style="margin:0;font-size:17px;line-height:1.55;max-width:460px;color:#E6E3DC">Películas sobre las personas, los lugares y las historias que vale la pena recordar.</p>
+<div><a class="btnw" href="#regalo">Regala su historia</a></div>
 </div>
-<div class="g12 rule" style="margin-top:22px;padding-top:12px;row-gap:12px">
-<p class="c4" style="margin:0;font-size:15px;font-weight:600">Documentales de memoria</p>
-<p class="c4" style="margin:0;font-size:15px">San Luis Potosí, México</p>
-<p class="c4" style="margin:0;font-size:15px;text-align:right">Dirección: Isaac Cázares</p>
+<div class="pg" style="position:relative;padding-bottom:28px">
+<div class="g12 hfr" style="border-top:1px solid rgba(255,255,255,.55);padding-top:14px;row-gap:10px">
+<p class="c3" style="margin:0;font-size:13px;font-weight:700;letter-spacing:.12em">HF Nº 014</p>
+<p class="c3" style="margin:0;font-size:22px;font-weight:600;font-style:italic;letter-spacing:-.01em">La vida de Rosa</p>
+<p class="c3" style="margin:0;font-size:15px">San Luis Potosí, 1941 a la fecha</p>
+<p class="c3" style="margin:0;font-size:13px;text-align:right;color:#D9D6CE">Imagen ilustrativa</p>
+</div>
 </div>
 </section>
-<section class="pg" style="padding-bottom:96px">
-<div style="position:relative;width:100%;aspect-ratio:16/8;overflow:hidden;background:#141414">
-<img fetchpriority="high" src="assets/entrevista.webp" alt="Mujer mayor sonriendo durante una entrevista en su cocina" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%">
-<div style="position:absolute;right:6%;bottom:9%;display:flex;flex-direction:row-reverse;gap:12px;color:#FFFFFF;text-shadow:0 2px 12px rgba(0,0,0,.75)"><span style="width:4px;background:#FFFFFF"></span><div style="display:flex;flex-direction:column;align-items:flex-end"><span style="font-size:clamp(18px,2vw,30px);font-weight:600">Rosa [APELLIDO]</span><span style="font-size:14px">Protagonista · Nació en 1941</span></div></div>
-</div>
-<div class="g12" style="margin-top:14px;row-gap:16px">
-<div class="c3"><p class="lbl" style="margin:0;color:#8E2F22;">HF Nº 014</p></div>
-<div class="c5"><p style="margin:0;font-size:clamp(24px,2.4vw,34px);font-weight:600;font-style:italic;letter-spacing:-.02em;line-height:1.1">La vida de Rosa</p><p style="margin:6px 0 0;font-size:15px;color:#5E5A53">San Luis Potosí, 1941 a la fecha. Documental, [DURACIÓN]. Colección de la familia [APELLIDO].</p></div>
-<p class="c4" style="margin:0;font-size:13px;color:#5E5A53;text-align:right">Imagen ilustrativa</p>
-</div>
-</section>
-<section class="pg" style="padding-bottom:120px">
-<div class="g12 rule" style="padding-top:16px;row-gap:24px">
+<section class="pg" style="padding-top:120px;padding-bottom:120px">
+<div class="g12" style="row-gap:24px">
 <div class="c3"><p class="lbl" style="margin:0;color:#141414;">Sobre el acervo</p></div>
 <div class="c9" style="display:flex;flex-direction:column;gap:28px">
-<p class="mid" style="margin:0;font-weight:500">Cada familia es una colección. Hacemos documentales de vida con el oficio del cine documental profesional, y los entregamos como una pieza de museo: con su número de catálogo, su ficha y su archivo.</p>
-<p style="margin:0;font-size:17px;line-height:1.6;color:#5E5A53;max-width:640px">No es un video de fotos ni de evento social. Es una película sobre una vida, con entrevistas, el archivo de la familia y escenas de su día a día, para que la conozcan las siguientes generaciones.</p>
+<p class="mid" style="margin:0;font-weight:500">En búsqueda de la preservación cultural, histórica y familiar, creamos cine con el oficio documental, para que cada historia trascienda su tiempo.</p>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#5E5A53;max-width:640px">Empezamos por casa: las anécdotas de sobremesa, las fotos y las películas que guarda cada familia. Y seguimos con los lugares, los oficios y todo aquello que nos gusta contar.</p>
 </div>
 </div>
+</section>
+<section class="pg" id="ideas" style="padding-bottom:120px">
+<div class="g12 rule" style="padding-top:16px;row-gap:24px;margin-bottom:40px">
+<div class="c3"><p class="lbl" style="margin:0;color:#141414;">Ideas</p></div>
+<h2 class="c9 big" style="margin:0;font-weight:700">Algunas historias que podemos contar.</h2>
+</div>
+<div class="g12 hair" style="padding:18px 0;row-gap:6px;align-items:baseline"><span class="c3 lbl" style="color:#5E5A53">01</span><span class="c4" style="font-size:24px;font-weight:700;letter-spacing:-.015em">La vida del abuelo</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Un documental sobre su historia, contada por él y por quienes lo conocen.</span></div><div class="g12 hair" style="padding:18px 0;row-gap:6px;align-items:baseline"><span class="c3 lbl" style="color:#5E5A53">02</span><span class="c4" style="font-size:24px;font-weight:700;letter-spacing:-.015em">Cápsula del tiempo</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Un mensaje filmado de padres a hijos, para abrirlo cuando crezcan.</span></div><div class="g12 hair" style="padding:18px 0;row-gap:6px;align-items:baseline"><span class="c3 lbl" style="color:#5E5A53">03</span><span class="c4" style="font-size:24px;font-weight:700;letter-spacing:-.015em">Un acontecimiento</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">El seguimiento de algo que importa: una boda, una mudanza, una reapertura, un viaje.</span></div><div class="g12 hair" style="padding:18px 0;row-gap:6px;align-items:baseline"><span class="c3 lbl" style="color:#5E5A53">04</span><span class="c4" style="font-size:24px;font-weight:700;letter-spacing:-.015em">El negocio familiar</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Cómo empezó, quién lo sostuvo y hacia dónde va.</span></div><div class="g12 hair" style="padding:18px 0;row-gap:6px;align-items:baseline"><span class="c3 lbl" style="color:#5E5A53">05</span><span class="c4" style="font-size:24px;font-weight:700;letter-spacing:-.015em">Un lugar</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">La casa, el barrio, el rancho: los espacios donde pasó todo.</span></div><div class="g12 hair" style="padding:18px 0;row-gap:6px;align-items:baseline"><span class="c3 lbl" style="color:#5E5A53">06</span><span class="c4" style="font-size:24px;font-weight:700;letter-spacing:-.015em">Un oficio</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">La receta, el taller, la cosecha: lo que se aprende mirando.</span></div>
+<div class="hair"></div>
 </section>
 <section class="pg" id="indice" style="padding-bottom:120px">
 <div style="display:flex;justify-content:space-between;align-items:baseline;padding-bottom:12px"><p class="lbl" style="margin:0;color:#141414;">Índice</p><p class="lbl" style="margin:0;color:#5E5A53;">Tres líneas</p></div>
 <a class="row rule" href="#familia" style=""><span class="lbl">HF</span><span class="big rt" style="font-weight:700">Historias de familia →</span><span class="lbl rx" style="color:#8E2F22">Abierto</span></a>
 <a class="row rule" href="#indice" style=""><span class="lbl">HO</span><span class="big rt" style="font-weight:700">Historias de origen →</span><span class="lbl rx" style="color:#5E5A53">Próximamente</span></a>
 <a class="row rule" href="#indice" style=""><span class="lbl">CA</span><span class="big rt" style="font-weight:700">Colección Acervo →</span><span class="lbl rx" style="color:#5E5A53">Próximamente</span></a>
-<a class="row rule" href="#regalo" style="border-bottom:1.5px solid #141414;"><span class="lbl">2026</span><span class="big rt" style="font-weight:700">Regala su historia →</span><span class="lbl rx" style="color:#8E2F22">Hasta [FECHA]</span></a>
+<a class="row rule" href="#regalo" style="border-bottom:1.5px solid #141414;"><span class="lbl">2026</span><span class="big rt" style="font-weight:700">Regala su historia →</span><span class="lbl rx" style="color:#8E2F22">Hasta el 6 de enero</span></a>
+</section>
+<section style="background:#141414;color:#F4F3EF;position:relative;overflow:hidden">
+<div class="pg" style="padding-top:110px;padding-bottom:110px;position:relative">
+<div class="gal">
+<figure style="grid-column:span 4;margin:0px 0 0;display:flex;flex-direction:column;gap:10px"><img loading="lazy" src="assets/entrega.webp" alt="La entrega: caja, libro, disco, USB y tarjeta" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block"><figcaption style="font-size:13px;color:#B9B4AA">La entrega · caja, bóveda, libro y tarjeta</figcaption></figure>
+<figure style="grid-column:span 4;margin:160px 0 0;display:flex;flex-direction:column;gap:10px"><img loading="lazy" src="assets/entrevista.webp" alt="Entrevista en la cocina" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block"><figcaption style="font-size:13px;color:#B9B4AA">La entrevista · luz y sonido de cine</figcaption></figure>
+<figure style="grid-column:span 4;margin:60px 0 0;display:flex;flex-direction:column;gap:10px"><img loading="lazy" src="assets/estreno.webp" alt="Familia viendo la película en la tele" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block"><figcaption style="font-size:13px;color:#B9B4AA">El estreno · en casa, con toda la familia</figcaption></figure>
+</div>
+<p class="galtxt" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;font-size:clamp(48px,7vw,112px);font-weight:500;letter-spacing:-.04em;line-height:.95;text-align:center;color:#FFFFFF;text-shadow:0 4px 40px rgba(0,0,0,.6);pointer-events:none;width:90%">Hecho en<br>San Luis Potosí</p>
+</div>
 </section>
 <section class="pg" id="familia" style="padding-bottom:120px">
 <div class="g12 rule" style="padding-top:16px;row-gap:24px;margin-bottom:48px">
 <div class="c3"><p class="lbl" style="margin:0;color:#141414;">Historias de familia</p></div>
 <h2 class="c9 big" style="margin:0;font-weight:700">Una película sobre la vida de quien más quieres.</h2>
 </div>
-<div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">01</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Primera conversación</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Conocemos la historia y armamos una línea de tiempo.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">02</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">El archivo</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Fotos, cartas, Super 8 y VHS. Se digitaliza y cada pieza recibe su número.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">03</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Entrevistas</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Con luz, sonido y composición de cine. Su voz, sus gestos, su forma de ser.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">04</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Vida cotidiana</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Cocinar, el jardín, el negocio, las fotos con los nietos.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">05</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Postproducción</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Edición, música, diseño sonoro y color.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">06</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Entrega</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Una caja con la película, su bóveda y su libro.</span></div>
+<div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">01</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Primera conversación</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Conocemos la historia y armamos una línea de tiempo.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">02</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">El archivo</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Reunimos fotos, cartas, Super 8 y VHS, los digitalizamos y los restauramos.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">03</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Entrevistas</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Con luz, sonido y composición de cine. Su voz, sus gestos, su forma de ser.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">04</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Vida cotidiana</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Cocinar, el jardín, el negocio, las fotos con los nietos.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">05</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Postproducción</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Edición, música, diseño sonoro y color.</span></div><div class="g12 hair" style="padding:16px 0;row-gap:6px"><span class="c3 lbl" style="color:#8E2F22">06</span><span class="c4" style="font-size:22px;font-weight:700;letter-spacing:-.01em">Entrega</span><span class="c5" style="font-size:16px;line-height:1.5;color:#5E5A53">Una caja con la película, su bóveda y su libro.</span></div>
 <div class="hair"></div>
+</section>
+<section class="pg" id="archivo" style="padding-bottom:120px">
+<div class="g12 rule" style="padding-top:16px;row-gap:24px;align-items:start">
+<div class="c3"><p class="lbl" style="margin:0;color:#141414;">El archivo</p></div>
+<div class="c5" style="display:flex;flex-direction:column;gap:22px">
+<h2 class="big" style="margin:0;font-weight:700">Restauramos lo que el tiempo fue borrando.</h2>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#5E5A53">Escaneamos en alta resolución las fotos, cartas y películas de cada historia. Quitamos rasgaduras y manchas, recuperamos el color y las entregamos digitalizadas, junto con los originales.</p>
+</div>
+<figure class="c4" style="margin:0;display:flex;flex-direction:column;gap:10px">
+<video src="assets/restauracion-1968.mp4" poster="assets/restauracion-poster.webp" autoplay muted loop playsinline aria-label="Fotografía familiar de 1968 antes y después de su restauración" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#E9E7E2"></video>
+<figcaption style="display:flex;justify-content:space-between;font-size:13px;color:#5E5A53"><span>Fotografía familiar, 1968</span><span>Antes y después</span></figcaption>
+</figure>
+</div>
 </section>
 <section class="pg" style="padding-bottom:120px">
 <div class="g12" style="row-gap:48px">
 <div class="c12"><p class="lbl" style="margin:0;color:#141414;">Planes</p></div>
-<div class="c6" style="display:flex;flex-direction:column"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-top:1.5px solid #141414"><span class="mid" style="font-weight:700">Historia</span><span class="lbl" style="color:#8E2F22">8 a 12 min</span></div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Investigación y línea de tiempo</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Entrevista extensa al protagonista</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Filmación de su vida cotidiana</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Archivo digitalizado y catalogado</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Caja, bóveda, libro y tarjeta</div><div style="border-top:1.5px solid #141414"></div><a href="#contacto" style="margin-top:14px;font-size:16px;font-weight:700;text-decoration:none;color:#8E2F22">Pide tu cotización →</a></div>
-<div class="c6" style="display:flex;flex-direction:column"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-top:1.5px solid #141414"><span class="mid" style="font-weight:700">Legado</span><span class="lbl" style="color:#8E2F22">20 a 25 min</span></div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Diseño narrativo a la medida</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Protagonistas y familia</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Dos jornadas de filmación</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Archivo acordado y restaurado</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Caja premium y libro editorial</div><div style="border-top:1.5px solid #141414"></div><a href="#contacto" style="margin-top:14px;font-size:16px;font-weight:700;text-decoration:none;color:#8E2F22">Pide tu cotización →</a></div>
+<div class="c6" style="display:flex;flex-direction:column"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-top:1.5px solid #141414"><span class="mid" style="font-weight:700">Historia</span><span class="lbl" style="color:#8E2F22">8 a 12 min</span></div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Investigación y línea de tiempo</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Entrevista extensa al protagonista</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Filmación de su vida cotidiana</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Archivo digitalizado y catalogado</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Caja, bóveda, libro y tarjeta</div><div style="border-top:1.5px solid #141414"></div><a href="mailto:hola@isaacazares.com?subject=Cotizaci%C3%B3n%20Acervo%20Cine" style="margin-top:14px;font-size:16px;font-weight:700;text-decoration:none;color:#8E2F22">Pide tu cotización →</a></div>
+<div class="c6" style="display:flex;flex-direction:column"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-top:1.5px solid #141414"><span class="mid" style="font-weight:700">Legado</span><span class="lbl" style="color:#8E2F22">20 a 25 min</span></div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Diseño narrativo a la medida</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Protagonistas y familia</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Dos jornadas de filmación</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Archivo acordado y restaurado</div><div style="padding:12px 0;border-top:1px solid #141414;font-size:16px">Caja premium y libro editorial</div><div style="border-top:1.5px solid #141414"></div><a href="mailto:hola@isaacazares.com?subject=Cotizaci%C3%B3n%20Acervo%20Cine" style="margin-top:14px;font-size:16px;font-weight:700;text-decoration:none;color:#8E2F22">Pide tu cotización →</a></div>
 </div>
 </section>
 <section class="pg" style="padding-bottom:120px">
@@ -114,49 +157,35 @@ a{color:#141414}a:hover{color:#8E2F22}
 </div>
 </div>
 </section>
-<section id="regalo" style="background:#FFFFFF;color:#141414">
-<div class="pg" style="padding-top:20px;padding-bottom:96px">
-<div class="g12" style="border-top:3px solid #8E2F22;padding-top:16px;row-gap:24px">
-<div class="c3"><p class="lbl" style="margin:0;color:#8E2F22;">Navidad 2026</p></div>
-<h2 class="c9 mega" style="margin:0;font-weight:700;font-size:clamp(72px,13vw,210px);color:#8E2F22">Regala su historia.</h2>
-<div class="c3"></div>
-<p class="c5" style="margin:0;font-size:19px;line-height:1.55">Un certificado de regalo para un documental de Historias de familia. Se entrega en Navidad; la producción se agenda en 2027.</p>
-<div class="c4" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;gap:16px;padding:8px 0;border-top:1px solid #141414"><span style="width:110px;flex:none;font-size:13px;color:#5E5A53">Línea</span><span style="font-size:15px">Historias de familia</span></div><div style="display:flex;gap:16px;padding:8px 0;border-top:1px solid #141414"><span style="width:110px;flex:none;font-size:13px;color:#5E5A53">Disponible</span><span style="font-size:15px">Hasta [FECHA]</span></div><div class="hair"></div><a href="#contacto" style="margin-top:8px;font-size:17px;font-weight:700;color:#8E2F22">Quiero regalarlo →</a></div>
-</div>
-</div>
-</section>
-<section style="background:#141414;color:#F4F3EF">
-<div class="pg" style="padding-top:20px;padding-bottom:96px">
-<div class="g12" style="border-top:1.5px solid #F4F3EF;padding-top:16px;row-gap:24px">
-<div class="c3"><p class="lbl" style="margin:0;color:#F4F3EF;">El estreno</p></div>
-<h2 class="c9 big" style="margin:0;font-weight:700">El estreno es en casa, con toda la familia.</h2>
-<div class="c12" style="margin-top:24px;position:relative;aspect-ratio:16/8;overflow:hidden"><img loading="lazy" decoding="async" src="assets/estreno.webp" alt="Abuelos y nietos viendo en la tele una foto antigua de la pareja" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%"></div>
-<div class="c3"></div>
-<p class="c6" style="margin:0;font-size:17px;line-height:1.6;color:#B9B4AA">Conectas la USB a la tele o escaneas la tarjeta. Quienes viven lejos la ven el mismo día, desde donde estén.</p>
-<p class="c3" style="margin:0;font-size:13px;color:#B9B4AA;text-align:right">Imagen ilustrativa</p>
-</div>
-</div>
-</section>
 <section class="pg" style="padding-top:120px;padding-bottom:120px">
 <div class="g12 rule" style="padding-top:16px;row-gap:24px">
 <div class="c3"><p class="lbl" style="margin:0;color:#141414;">Dirección</p></div>
-<div class="c5"><h2 class="big" style="margin:0;font-weight:700">Isaac Cázares</h2><p style="margin:16px 0 0;font-size:17px;line-height:1.6;color:#5E5A53">Editor y cineasta potosino. Lleva el oficio del documental profesional a las historias de las familias y los lugares de San Luis Potosí.</p></div>
-<div class="c4"><div style="display:flex;gap:16px;padding:8px 0;border-top:1px solid #141414"><span style="width:110px;flex:none;font-size:13px;color:#5E5A53">Plataformas</span><span style="font-size:15px">Netflix, ViX, VICE</span></div><div style="display:flex;gap:16px;padding:8px 0;border-top:1px solid #141414"><span style="width:110px;flex:none;font-size:13px;color:#5E5A53">Festivales</span><span style="font-size:15px">SXSW 2025</span></div><div style="display:flex;gap:16px;padding:8px 0;border-top:1px solid #141414"><span style="width:110px;flex:none;font-size:13px;color:#5E5A53">Premios</span><span style="font-size:15px">Premio Ariel</span></div><div style="display:flex;gap:16px;padding:8px 0;border-top:1px solid #141414"><span style="width:110px;flex:none;font-size:13px;color:#5E5A53">Base</span><span style="font-size:15px">San Luis Potosí</span></div><div class="hair"></div></div>
+<div class="c4"><h2 class="big" style="margin:0;font-weight:700">Isaac Cázares</h2><p style="margin:16px 0 0;font-size:17px;line-height:1.6;color:#5E5A53">Editor y cineasta potosino. Acervo nace de su trabajo en documentales como estos, y de las ganas de contar las historias que tenemos cerca: las que vale la pena guardar.</p><div style="display:flex;gap:22px;flex-wrap:wrap;margin-top:20px;font-size:15px;font-weight:700"><a href="https://www.imdb.com/es-es/name/nm13869311/" target="_blank" rel="noopener" style="color:#8E2F22;text-decoration:none">IMDb ↗</a><a href="https://www.instagram.com/isaacazares/" target="_blank" rel="noopener" style="color:#8E2F22;text-decoration:none">Instagram ↗</a><a href="https://www.isaacazares.com" target="_blank" rel="noopener" style="color:#8E2F22;text-decoration:none">isaacazares.com ↗</a></div></div>
+<div class="c5"><p class="lbl" style="margin:0;color:#5E5A53;margin-bottom:10px">Proyectos</p><div style="padding:14px 0;border-top:1px solid #141414;display:flex;flex-direction:column;gap:4px"><span style="font-size:20px;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.2">Juan Gabriel: Debo, puedo y quiero</span><span style="font-size:14px;color:#5E5A53">Serie documental · Netflix · 2025</span></div><div style="padding:14px 0;border-top:1px solid #141414;display:flex;flex-direction:column;gap:4px"><span style="font-size:20px;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.2">Las tres muertes de Marisela Escobedo</span><span style="font-size:14px;color:#5E5A53">Documental · Netflix · 2020</span></div><div style="padding:14px 0;border-top:1px solid #141414;display:flex;flex-direction:column;gap:4px"><span style="font-size:20px;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.2">Club América vs. Club América</span><span style="font-size:14px;color:#5E5A53">Serie documental · 2022</span></div><div class="hair"></div></div>
 </div>
 </section>
-<section class="pg" id="contacto" style="padding-bottom:64px">
-<div class="rule" style="padding-top:16px;display:flex;flex-direction:column;gap:24px">
-<p class="lbl" style="margin:0;color:#141414;">Contacto</p>
-<a href="#contacto" class="big" style="font-weight:700;text-decoration:none">Cuéntanos de quién es la historia →</a>
-<div class="g12 rule" style="padding-top:12px;row-gap:10px"><p class="c4" style="margin:0;font-size:15px">WhatsApp [NÚMERO]</p><p class="c4" style="margin:0;font-size:15px">[CORREO]</p><p class="c4" style="margin:0;font-size:15px;text-align:right">@acervocine.mx</p></div>
+<section id="regalo" style="background:#141414;color:#FFFFFF;border-top:1px solid #2E2E2E">
+<div class="pg" style="padding-top:120px;padding-bottom:120px;display:flex;flex-direction:column;gap:36px">
+<p class="lbl" style="margin:0;color:#D9D6CE;">Navidad 2026</p>
+<h2 style="margin:0;font-size:clamp(64px,11vw,180px);font-weight:500;letter-spacing:-.05em;line-height:.9">Regala su<br>historia.</h2>
+<div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap"><a class="btnw" href="mailto:hola@isaacazares.com?subject=Regala%20su%20historia">Quiero regalarlo</a><span style="font-size:15px;color:#B9B4AA">Certificado de regalo para un documental de Historias de familia. Disponible hasta el 6 de enero.</span></div>
 </div>
 </section>
 </main>
-<footer style="background:#141414;color:#F4F3EF">
-<div class="pg" style="padding-top:28px;padding-bottom:28px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
-<div style="width:120px;height:120px;flex:none;box-sizing:border-box;border:2px solid #F4F3EF;background:#141414;color:#F4F3EF;display:flex;flex-direction:column;justify-content:space-between;padding:6px 7px"><div style="display:flex;justify-content:space-between"><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span></div><div style="display:flex;justify-content:space-between;align-items:flex-end"><span style="font-size:62px;font-weight:700;letter-spacing:-.06em;line-height:.8">AC</span><span style="font-size:8px;font-weight:700;letter-spacing:.06em;line-height:1.15;text-align:right">Nº<br>001</span></div><div style="display:flex;justify-content:space-between"><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span><span style="width:8px;height:5px;background:#F4F3EF;border-radius:2px"></span></div></div>
-<p style="margin:0;font-size:13px;color:#B9B4AA">Acervo Cine · Documentales de memoria · San Luis Potosí</p>
+<footer id="contacto" class="foot" style="background:#141414;color:#F4F3EF;border-top:1px solid #2E2E2E">
+<div class="pg" style="padding-top:64px;padding-bottom:40px;display:flex;flex-direction:column;gap:56px">
+<div class="g12" style="row-gap:36px">
+<div class="c3" style="display:flex;flex-direction:column;gap:18px"><span style="display:inline-flex;align-items:center;gap:4px;color:#FFFFFF"><span style="font-size:30px;font-weight:700;letter-spacing:-.055em;line-height:.8">Acervo</span><span style="background:#8E2F22;color:#FFFFFF;font-size:8px;font-weight:700;letter-spacing:.14em;padding:3px 2px 2px 3px;line-height:1">CINE</span></span><p style="margin:0;font-size:15px;color:#B9B4AA">Documentales de memoria</p></div>
+<div class="c3"><p class="lbl" style="margin:0 0 12px;color:#B9B4AA">Líneas</p><ul style="margin:0;padding:0;list-style:none;font-size:15px"><li style="padding:5px 0"><a href="#familia">Historias de familia</a></li><li style="padding:5px 0"><a href="#indice">Historias de origen</a></li><li style="padding:5px 0"><a href="#indice">Colección Acervo</a></li><li style="padding:5px 0"><a href="#regalo">Regala su historia</a></li></ul></div>
+<div class="c3"><p class="lbl" style="margin:0 0 12px;color:#B9B4AA">Contacto</p><ul style="margin:0;padding:0;list-style:none;font-size:15px"><li style="padding:5px 0"><a href="mailto:hola@isaacazares.com">hola@isaacazares.com</a></li><li style="padding:5px 0"><a href="https://www.instagram.com/acervocine.mx/" target="_blank" rel="noopener">Instagram @acervocine.mx</a></li></ul></div>
+<div class="c3"><p class="lbl" style="margin:0 0 12px;color:#B9B4AA">Estudio</p><ul style="margin:0;padding:0;list-style:none;font-size:15px"><li style="padding:5px 0">Dirección: Isaac Cázares</li><li style="padding:5px 0">San Luis Potosí, México</li></ul></div>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-top:1px solid #2E2E2E;padding-top:24px">
+<div style="width:84px;height:84px;flex:none;box-sizing:border-box;border:2px solid #F4F3EF;background:#141414;color:#F4F3EF;display:flex;flex-direction:column;justify-content:space-between;padding:4px 5px"><div style="display:flex;justify-content:space-between"><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span></div><div style="display:flex;justify-content:space-between;align-items:flex-end"><span style="font-size:44px;font-weight:700;letter-spacing:-.06em;line-height:.8">AC</span><span style="font-size:8px;font-weight:700;letter-spacing:.06em;line-height:1.15;text-align:right">Nº<br>001</span></div><div style="display:flex;justify-content:space-between"><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span><span style="width:6px;height:4px;background:#F4F3EF;border-radius:2px"></span></div></div>
+<p style="margin:0;font-size:13px;color:#8C877D">© 2026 Acervo Cine</p>
+</div>
 </div>
 </footer>
+</div>
 </body>
 </html>
